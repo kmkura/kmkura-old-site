@@ -1,0 +1,50 @@
+/* ============================================
+   Custom Color Scheme – Academic / Wowchemy
+   ============================================ */
+
+:root {
+  /* Primary Colors */
+  --primary-color: #0D5C8C;        /* Navy Blue */
+  --secondary-color: #AA8A4C;      /* Gold */
+  --accent-color: #1E88E5;         /* Accent Blue */
+  --dark-blue: #0A4A6E;
+  --light-gold: #C9B68C;
+
+  /* Neutrals */
+  --text-color: #2C2C2C;
+  --text-light: #666666;
+  --bg-light: #F7F7F7;
+  --white: #FFFFFF;
+}
+
+/* Links */
+a {
+  color: var(--primary-color);
+}
+a:hover {
+  color: var(--secondary-color);
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+.btn-primary:hover {
+  background-color: var(--primary-color);
+}
+
+/* Navbar */
+nav#navbar-main {
+  border-bottom: 3px solid var(--secondary-color);
+}
+.navbar-brand {
+  color: var(--primary-color) !important;
+}
+
+/* Section titles */
+.section-heading h1,
+.section-heading h2,
+.section-heading h3 {
+  color: var(--primary-color);
+}
