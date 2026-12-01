@@ -1,0 +1,26 @@
+---
+layout: archive
+title: "Awards & Recognition"
+permalink: /awards/
+author_profile: true
+---
+
+## Awards
+
+* **2018** – Teaching Excellence Award, Universiti Teknologi Brunei
+* **2018** – Best Paper Award, 3rd International Conference on Business Management (ICBM 2018)
+* **2014** – Best Paper Award, 6th International Borneo Business Conference (IBBC 2014), Faculty of Business and Economics, Universiti Malaysia Sarawak (UNIMAS)
+
+## Editorial and reviewer roles
+
+* Ad-hoc Reviewer, *International Journal of Human Resource Management*
+* Ad-hoc Reviewer, *Frontiers in Psychology* (Organizational Psychology)
+* Ad-hoc Reviewer, *SAGE Open*
+
+## Professional memberships
+
+* Academy of Management (AOM)
+* American Psychological Association (APA)
+* Nigerian Institute of Management (Chartered Member)
+* Institute of Management Consultants of Nigeria
+* Commodity Brokers Association of Nigeria

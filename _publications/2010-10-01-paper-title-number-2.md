@@ -1,14 +1,14 @@
 ---
-title: "Paper Title Number 2"
+title: 'Dataset on a reliability generalization meta-analysis of the Oxford COVID-19 Vaccine Hesitancy Scale'
 collection: publications
 category: manuscripts
-permalink: /publication/2010-10-01-paper-title-number-2
-excerpt: 'This paper is about the number 2. The number 3 is left for future work.'
-date: 2010-10-01
-venue: 'Journal 1'
-slidesurl: 'http://academicpages.github.io/files/slides2.pdf'
-paperurl: 'http://academicpages.github.io/files/paper2.pdf'
-citation: 'Your Name, You. (2010). &quot;Paper Title Number 2.&quot; <i>Journal 1</i>. 1(2).'
+permalink: /publication/2024-covid-vaccine-hesitancy-dataset
+date: 2024-01-01
+venue: 'Data in Brief'
+paperurl: 'https://doi.org/10.1016/j.dib.2024.110451'
+citation: 'Kura, K. M., & Abubakar, R. A. (2024). Dataset on a reliability generalization meta-analysis of the Oxford COVID-19 Vaccine Hesitancy Scale. <i>Data in Brief, 54</i>, 110451. https://doi.org/10.1016/j.dib.2024.110451'
 ---
 
-The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
+Kura, K. M., & Abubakar, R. A. (2024). Dataset on a reliability generalization meta-analysis of the Oxford COVID-19 Vaccine Hesitancy Scale. <i>Data in Brief, 54</i>, 110451. <a href="https://doi.org/10.1016/j.dib.2024.110451">https://doi.org/10.1016/j.dib.2024.110451</a>
+
+[Read the article](https://doi.org/10.1016/j.dib.2024.110451){: .btn .btn--primary}

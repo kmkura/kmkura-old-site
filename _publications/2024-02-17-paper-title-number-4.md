@@ -1,13 +1,14 @@
 ---
-title: "Paper Title Number 4"
+title: 'Residents’ attitudes, behaviour, and willingness to recycle e-waste in Brunei Darussalam'
 collection: publications
 category: conferences
-permalink: /publication/2024-02-17-paper-title-number-4
-excerpt: 'This paper is about fixing template issue #693.'
-date: 2024-02-17
-venue: 'GitHub Journal of Bugs'
-paperurl: 'http://academicpages.github.io/files/paper3.pdf'
-citation: 'Your Name, You. (2024). &quot;Paper Title Number 3.&quot; <i>GitHub Journal of Bugs</i>. 1(3).'
+permalink: /publication/2024-e-waste-recycling-brunei
+date: 2024-02-01
+venue: 'IOP Conference Series: Earth and Environmental Science'
+paperurl: 'https://doi.org/10.1088/1755-1315/1303/1/012038'
+citation: 'Idris, R., Shams, S., Kura, K. M., & Yusof, I. (2024). Residents’ attitudes, behaviour, and willingness to recycle e-waste in Brunei Darussalam. <i>IOP Conference Series: Earth and Environmental Science, 1303</i>(1), 012038. https://doi.org/10.1088/1755-1315/1303/1/012038'
 ---
 
-The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
+Idris, R., Shams, S., Kura, K. M., & Yusof, I. (2024). Residents’ attitudes, behaviour, and willingness to recycle e-waste in Brunei Darussalam. <i>IOP Conference Series: Earth and Environmental Science, 1303</i>(1), 012038. <a href="https://doi.org/10.1088/1755-1315/1303/1/012038">https://doi.org/10.1088/1755-1315/1303/1/012038</a>
+
+[Read the article](https://doi.org/10.1088/1755-1315/1303/1/012038){: .btn .btn--primary}
