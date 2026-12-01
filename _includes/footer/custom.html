@@ -1,3 +1,27 @@
 <!-- start custom footer snippets -->
-<a href="/sitemap/">Sitemap</a>
+<div class="kk-footer-links">
+  <a href="{{ base_path }}/privacy/">Privacy Policy</a> ·
+  <a href="{{ base_path }}/sitemap/">Sitemap</a>
+</div>
+
+<div id="kk-cookie" class="kk-cookie" role="dialog" aria-live="polite" aria-label="Cookie notice" hidden>
+  <p>
+    <i class="fas fa-cookie-bite" aria-hidden="true"></i>
+    This website does not use tracking or advertising cookies. It may store a small setting in your browser to remember this message.
+    <a href="{{ base_path }}/privacy/">Read the Privacy Policy</a>.
+  </p>
+  <button type="button" id="kk-cookie-ok">OK, got it</button>
+</div>
+<script>
+  (function () {
+    var box = document.getElementById('kk-cookie');
+    var seen = false;
+    try { seen = localStorage.getItem('kk-cookie-ok') === '1'; } catch (e) {}
+    if (!seen) { box.hidden = false; }
+    document.getElementById('kk-cookie-ok').addEventListener('click', function () {
+      try { localStorage.setItem('kk-cookie-ok', '1'); } catch (e) {}
+      box.hidden = true;
+    });
+  })();
+</script>
 <!-- end custom footer snippets -->

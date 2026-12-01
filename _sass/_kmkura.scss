@@ -507,3 +507,41 @@ a:hover { color: $kk-gold; }
   .kk-hero__social a { width: 42px; height: 42px; font-size: 1.1em; }
 }
 .page__content .kk-hero h1 { margin-top: 0.1em; }
+
+/* ---- Footer links & cookie notice ---- */
+.kk-footer-links { margin-bottom: 0.5em; font-size: 0.85em; }
+.kk-cookie {
+  position: fixed;
+  left: 1em;
+  right: 1em;
+  bottom: 1em;
+  z-index: 100;
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  background: $kk-green-dark;
+  color: #E6F1EA;
+  border-top: 3px solid $kk-gold;
+  border-radius: 12px;
+  padding: 0.9em 1.2em;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+  font-size: 0.85em;
+}
+.kk-cookie[hidden] { display: none; }
+.kk-cookie p { margin: 0; line-height: 1.5; }
+.kk-cookie i { color: $kk-gold; margin-right: 0.3em; }
+.kk-cookie a { color: #fff; text-decoration: underline; }
+.kk-cookie button {
+  flex-shrink: 0;
+  background: $kk-gold;
+  color: $kk-green-deep;
+  border: 0;
+  border-radius: 8px;
+  padding: 0.6em 1.1em;
+  font-weight: 700;
+  cursor: pointer;
+}
+.kk-cookie button:hover { background: #fff; }
+@media (max-width: 600px) { .kk-cookie { flex-direction: column; text-align: center; } }
