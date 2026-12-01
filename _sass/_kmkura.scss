@@ -389,3 +389,44 @@ a:hover { color: $kk-gold; }
   .kk-about__photo { float: none; width: 100%; max-width: 340px; margin: 0 auto 2.5em; }
   .page__content .kk-hero h1 { font-size: 2em; }
 }
+
+/* ---- Compact header ---- */
+.kk-hero { padding: 1.3em 1.5em 1.4em; }
+.kk-hero:before { width: 170px; height: 100px; }
+.kk-hero:after { width: 130px; height: 80px; }
+.kk-hero__label { font-size: 0.62em; padding: 0.25em 0.85em; }
+.page__content .kk-hero h1 { font-size: 2.3em; margin: 0.25em 0 0.1em; }
+.page__content .kk-hero .kk-hero__title { font-size: 1em; margin: 0 0 0.9em; }
+.kk-hero .kk-hero__org { color: $kk-muted; font-weight: 500; margin: 0; }
+.kk-dot { color: $kk-gold; margin: 0 0.35em; }
+.kk-hero__buttons a { padding: 0.5em 1.2em; margin: 0 0.3em; font-size: 0.92em; }
+.kk-stat { padding: 0.75em 0.5em; }
+.kk-stat__num { font-size: 1.6em; }
+
+/* Academic profile buttons */
+.kk-links { display: flex; flex-wrap: wrap; gap: 0.6em; }
+.kk-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  padding: 0.5em 1em;
+  border: 1px solid $kk-line;
+  border-radius: 8px;
+  background: #fff;
+  color: $kk-green-dark !important;
+  font-size: 0.9em;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: all .2s ease;
+}
+.kk-links a i { color: $kk-green; width: 1.1em; text-align: center; }
+.kk-links a:hover { background: $kk-green; border-color: $kk-green; color: #fff !important; }
+.kk-links a:hover i { color: #fff; }
+
+@media (max-width: 800px) {
+  .kk-hero { padding: 1.3em 1em; }
+  .page__content .kk-hero h1 { font-size: 1.7em; }
+  .kk-dot { display: none; }
+  .kk-hero .kk-hero__org { display: block; }
+  .kk-hero__buttons a { margin: 0.25em; }
+}
