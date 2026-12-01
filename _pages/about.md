@@ -13,7 +13,6 @@ redirect_from:
 <div class="kk-home">
 
 <div class="kk-hero">
-  <span class="kk-hero__label">Organizational Scientist</span>
   <h1>Kabiru Maitama <span>Kura</span>, Ph.D.</h1>
   <p class="kk-hero__title">Associate Professor of Human Resource Management</p>
   <p class="kk-hero__org"><i class="fas fa-university"></i>Bahrain Polytechnic, Kingdom of Bahrain</p>
