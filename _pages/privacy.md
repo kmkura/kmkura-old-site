@@ -32,4 +32,4 @@ Links to other websites (for example Google Scholar, ORCID, ResearchGate, Linked
 
 ## Contact
 
-If you have any questions about this policy, please email [kabiru.kura@polytechnic.bh](mailto:kabiru.kura@polytechnic.bh).
+If you have any questions about this policy, please email [kmkura@gmail.com](mailto:kmkura@gmail.com).
