@@ -31,8 +31,8 @@ redirect_from:
 </div>
 
 <div class="kk-stats">
-  <div class="kk-stat"><span class="kk-stat__num">50+</span><span class="kk-stat__label">Publications</span></div>
-  <div class="kk-stat"><span class="kk-stat__num">1000+</span><span class="kk-stat__label">Citations</span></div>
+  <div class="kk-stat"><span class="kk-stat__num">90+</span><span class="kk-stat__label">Publications</span></div>
+  <div class="kk-stat"><span class="kk-stat__num">1500+</span><span class="kk-stat__label">Citations</span></div>
   <div class="kk-stat"><span class="kk-stat__num">15+</span><span class="kk-stat__label">Years Experience</span></div>
 </div>
 
