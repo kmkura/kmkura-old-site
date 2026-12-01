@@ -228,11 +228,10 @@ defaults:
       path: ""
       type: posts
     values:
-      published: false
       layout: single
       author_profile: true
       read_time: true
-      comments: true
+      comments: false
       share: true
       related: true
   # _pages

@@ -545,3 +545,74 @@ a:hover { color: $kk-gold; }
 }
 .kk-cookie button:hover { background: #fff; }
 @media (max-width: 600px) { .kk-cookie { flex-direction: column; text-align: center; } }
+
+/* ==========================================================
+   Publications page – grouped by year (APA style)
+   ========================================================== */
+.kk-pub-intro { line-height: 1.75; margin-bottom: 1.5em; }
+.page__content h2.kk-year, .archive h2.kk-year {
+  font-family: "Inter", sans-serif;
+  font-size: 1.35em;
+  font-weight: 700;
+  color: $kk-green-dark;
+  margin: 1.6em 0 0.7em;
+  padding-bottom: 0.3em;
+  border-bottom: 2px solid $kk-line;
+}
+.kk-pub {
+  margin: 0 0 1.1em;
+  padding-left: 2.2em;
+  text-indent: -1.6em;
+  line-height: 1.75;
+  font-size: 0.95em;
+}
+.kk-pub-doi { overflow-wrap: anywhere; text-decoration: none; }
+.kk-pub-doi:hover { text-decoration: underline; }
+.kk-badge {
+  display: inline-block;
+  text-indent: 0;
+  font-size: 0.72em;
+  line-height: 1.4;
+  padding: 0.1em 0.65em;
+  margin-left: 0.35em;
+  border: 1px solid $kk-green;
+  border-radius: 999px;
+  color: $kk-green !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+a.kk-badge:hover { background: $kk-green; color: #fff !important; }
+.kk-badge--plain { border-color: $kk-line; color: $kk-muted !important; margin: 0 0.35em 0.35em 0; text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* ==========================================================
+   Blog listing
+   ========================================================== */
+.kk-blog-sub { font-size: 1.15em; color: $kk-muted; margin-bottom: 0.4em; }
+.kk-blog-rss { font-size: 0.95em; }
+.kk-blog-tags { margin: 0.5em 0 1.5em; }
+.kk-post {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 1.5em;
+  padding: 1.5em 0;
+  border-top: 1px solid $kk-line;
+}
+.kk-post__meta { font-size: 0.85em; color: $kk-muted; display: flex; flex-direction: column; gap: 0.2em; }
+.page__content .kk-post__title, .archive .kk-post__title {
+  font-family: "Inter", sans-serif;
+  font-size: 1.35em;
+  font-weight: 600;
+  margin: 0 0 0.35em;
+  border: 0;
+  padding: 0;
+}
+.kk-post__title a { color: $kk-green-dark; text-decoration: none; }
+.kk-post__title a:hover { color: $kk-green; }
+.kk-post__tags { margin-bottom: 0.5em; }
+.kk-post__body p { margin: 0 0 0.5em; line-height: 1.7; }
+.kk-post__more { font-weight: 600; font-size: 0.9em; text-decoration: none; }
+@media (max-width: 700px) {
+  .kk-post { grid-template-columns: 1fr; gap: 0.4em; }
+  .kk-post__meta { flex-direction: row; gap: 1em; }
+}

@@ -5,32 +5,25 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
+<p class="kk-pub-intro">
+  My research examines workplace deviance, counterproductive work behavior, organizational citizenship behavior, leadership, green workplace behavior, and the effects of artificial intelligence on employees and work practices. Below is a list of my publications, grouped by year. Open access articles are marked; <a href="mailto:kmkura@gmail.com">email me</a> if anything is behind a paywall. For a complete and up-to-date list, see my <a href="{{ site.author.googlescholar }}">Google Scholar profile</a>.
+</p>
+
+{% assign pubs = site.publications | sort: "date" | reverse %}
+{% assign years = pubs | group_by_exp: "p", "p.date | date: '%Y'" %}
+
+{% for year in years %}
+<h2 class="kk-year">{{ year.name }}</h2>
+<div class="kk-pub-list">
+  {% for post in year.items %}
+  <div class="kk-pub">
+    {{ post.apa | default: post.citation }}
+    {% if post.doi %}<a class="kk-pub-doi" href="{{ post.doi }}">{{ post.doi }}</a>{% endif %}
+    {% if post.category == "conferences" %}<span class="kk-badge kk-badge--plain">Conference paper</span>{% endif %}
+    {% if post.openaccess %}<a class="kk-badge" href="{{ post.doi }}">Open access article</a>{% endif %}
+  </div>
   {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+</div>
+{% endfor %}
