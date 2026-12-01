@@ -445,3 +445,64 @@ a:hover { color: $kk-gold; }
 /* ---- Breathing room above the header buttons ---- */
 .kk-hero__buttons { margin-top: 0.9em; }
 .page__content .kk-hero .kk-hero__title { margin-bottom: 0.2em; }
+
+/* ---- Profile buttons one-third larger ---- */
+.kk-links a { font-size: 1.33em; }
+@media (max-width: 800px) { .kk-links a { font-size: 1.1em; } }
+.kk-links { display: grid; grid-template-columns: repeat(3, 1fr); }
+.kk-links a { justify-content: flex-start; }
+@media (max-width: 800px) { .kk-links { grid-template-columns: repeat(2, 1fr); } .kk-links a { font-size: 1em; padding: 0.6em 0.8em; } }
+
+/* ---- "Organizational Scientist" label at double size ---- */
+.kk-hero__label { font-size: 1.7em; padding: 0.25em 0.9em; gap: 0.45em; }
+.kk-hero__label:before { width: 0.45em; height: 0.45em; }
+@media (max-width: 800px) { .kk-hero__label { font-size: 1.25em; } }
+
+/* ---- Profile buttons at double size ---- */
+.kk-links { gap: 0.9em; }
+.kk-links a { font-size: 1.9em; padding: 0.45em 0.7em; gap: 0.5em; border-radius: 12px; }
+.kk-links a i { font-size: 1.15em; }
+@media (max-width: 1100px) { .kk-links { grid-template-columns: repeat(2, 1fr); } .kk-links a { font-size: 1.6em; } }
+@media (max-width: 800px) { .kk-links { grid-template-columns: 1fr; } .kk-links a { font-size: 1.35em; } }
+
+/* ---- Icon-only round profile buttons ---- */
+.kk-links.kk-links--icons { display: flex; flex-wrap: wrap; gap: 1em; grid-template-columns: none; }
+.kk-links.kk-links--icons a {
+  width: 72px;
+  height: 72px;
+  padding: 0;
+  font-size: 1em;
+  border-radius: 50%;
+  justify-content: center;
+  gap: 0;
+  border: 2px solid $kk-line;
+  box-shadow: 0 4px 12px rgba(14, 107, 67, 0.08);
+}
+.kk-links.kk-links--icons a i { font-size: 2em; width: auto; }
+.kk-links.kk-links--icons a:hover { transform: translateY(-3px); }
+@media (max-width: 800px) {
+  .kk-links.kk-links--icons { justify-content: center; gap: 0.75em; }
+  .kk-links.kk-links--icons a { width: 58px; height: 58px; font-size: 1em; }
+  .kk-links.kk-links--icons a i { font-size: 1.6em; }
+}
+@media (max-width: 800px) {
+  .kk-links.kk-links--icons { gap: 0.55em; }
+  .kk-links.kk-links--icons a { width: 50px; height: 50px; }
+  .kk-links.kk-links--icons a i { font-size: 1.4em; }
+}
+@media (max-width: 480px) {
+  .kk-links.kk-links--icons { gap: 0.4em; }
+  .kk-links.kk-links--icons a { width: 44px; height: 44px; }
+  .kk-links.kk-links--icons a i { font-size: 1.25em; }
+}
+
+/* ---- Final header layout (as approved) ---- */
+.page__content .kk-hero .kk-hero__title { margin: 0 0 0.15em; }
+.page__content .kk-hero .kk-hero__org { margin: 0; display: block; }
+.kk-hero__buttons { margin-top: 0.9em; }
+.kk-hero__social { margin-top: 1.1em; gap: 0.75em; justify-content: center; }
+.kk-hero__social a { width: 52px; height: 52px; font-size: 1.35em; border-width: 1px; }
+@media (max-width: 480px) {
+  .kk-hero__social { gap: 0.4em; }
+  .kk-hero__social a { width: 42px; height: 42px; font-size: 1.1em; }
+}

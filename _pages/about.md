@@ -15,10 +15,19 @@ redirect_from:
 <div class="kk-hero">
   <span class="kk-hero__label">Organizational Scientist</span>
   <h1>Kabiru Maitama <span>Kura</span>, Ph.D.</h1>
-  <p class="kk-hero__title">Associate Professor of Human Resource Management <span class="kk-dot">•</span> <span class="kk-hero__org">Bahrain Polytechnic, Kingdom of Bahrain</span></p>
+  <p class="kk-hero__title">Associate Professor of Human Resource Management</p>
+  <p class="kk-hero__org"><i class="fas fa-university"></i>Bahrain Polytechnic, Kingdom of Bahrain</p>
   <div class="kk-hero__buttons">
     <a class="kk-btn-green" href="{{ base_path }}/publications/">View Publications</a>
     <a class="kk-btn-outline" href="{{ base_path }}/contact/">Get In Touch</a>
+  </div>
+  <div class="kk-hero__social">
+    <a href="{{ site.author.googlescholar }}" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+    <a href="{{ site.author.orcid }}" title="ORCID" aria-label="ORCID"><i class="ai ai-orcid"></i></a>
+    <a href="{{ site.author.researchgate }}" title="ResearchGate" aria-label="ResearchGate"><i class="fab fa-researchgate"></i></a>
+    <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    <a href="https://www.youtube.com/@{{ site.author.youtube }}" title="YouTube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    <a href="mailto:{{ site.author.email }}" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
   </div>
 </div>
 
@@ -44,18 +53,6 @@ redirect_from:
   <p>He has also received several awards, including the Universiti Teknologi Brunei’s Teaching Excellence Award and Best Paper Award at the 6th International Borneo Business Conference (IBBC) 2014, organized by the Faculty of Business and Economics, University Malaysia Sarawak (UNIMAS), and the 3rd International Conference on Business Management (ICBM) 2018.</p>
   <p>Kabiru is a member of various professional bodies, including the Academy of Management (AOM), American Psychological Association (APA), Nigerian Institute of Management (Chartered), Commodity Brokers Association of Nigeria, and Institute of Management Consultants of Nigeria.</p>
     </div>
-  </div>
-</div>
-
-<div class="kk-section">
-  <h2>Academic Profiles</h2>
-  <div class="kk-links">
-    <a href="{{ site.author.googlescholar }}"><i class="fas fa-graduation-cap"></i>Google Scholar</a>
-    <a href="{{ site.author.orcid }}"><i class="ai ai-orcid"></i>ORCID</a>
-    <a href="{{ site.author.researchgate }}"><i class="fab fa-researchgate"></i>ResearchGate</a>
-    <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}"><i class="fab fa-linkedin-in"></i>LinkedIn</a>
-    <a href="https://www.youtube.com/@{{ site.author.youtube }}"><i class="fab fa-youtube"></i>YouTube</a>
-    <a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope"></i>Email</a>
   </div>
 </div>
 
