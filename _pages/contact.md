@@ -9,7 +9,7 @@ author_profile: true
 Associate Professor of Human Resource Management  
 Bahrain Polytechnic, Kingdom of Bahrain
 
-**Email:** [kabiru.kura@polytechnic.bh](mailto:kabiru.kura@polytechnic.bh)
+**Email:** [kmkura@gmail.com](mailto:kmkura@gmail.com)
 
 ## Find me online
 
