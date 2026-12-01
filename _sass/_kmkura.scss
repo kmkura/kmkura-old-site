@@ -430,3 +430,18 @@ a:hover { color: $kk-gold; }
   .kk-hero .kk-hero__org { display: block; }
   .kk-hero__buttons a { margin: 0.25em; }
 }
+
+/* ---- Label in Title Case, larger; bigger profile buttons ---- */
+.kk-hero__label {
+  font-size: 0.85em;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  padding: 0.3em 1em;
+}
+.kk-links { gap: 0.75em; }
+.kk-links a { font-size: 1em; padding: 0.6em 1.2em; gap: 0.6em; }
+.kk-links a i { font-size: 1.3em; width: 1.2em; }
+
+/* ---- Breathing room above the header buttons ---- */
+.kk-hero__buttons { margin-top: 0.9em; }
+.page__content .kk-hero .kk-hero__title { margin-bottom: 0.2em; }
